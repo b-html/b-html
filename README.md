@@ -80,6 +80,20 @@ Text is not escaped. You can write raw HTML with `>` (e.g. `><br />`).
 | `<!doctype xhtml mobile 1.2`, `<!doctype xhtml mobile` | XHTML Mobile 1.2 |
 | `<!doctype html PUBLIC ...`, `<!doctype html SYSTEM ...` | `<!DOCTYPE html PUBLIC ...>` (as is) |
 
+## CLI
+
+```console
+$ cargo install --git https://github.com/b-html/b-html
+
+$ # index.bhtml -> index.html
+$ b-html index.bhtml
+
+$ # src/**/*.bhtml -> public/**/*.html
+$ b-html -o public/ src/
+```
+
+Without `-o`, the HTML files are written next to the b-html files.
+
 ## Library
 
 ```rust
@@ -92,6 +106,7 @@ assert_eq!(html, r#"<p class="foo">Hello</p>"#);
 The output and the errors are compatible with the `html` format of b-html v0.9.0, except for:
 
 - The `format` option (including the `demo` format) is not supported.
+- The `h2b` mode of the CLI (HTML to b-html) is not supported yet.
 - Line terminators other than `\n` (such as `\r`) are treated as ordinary characters.
   (v0.9.0 fails to parse a line containing them.)
 
