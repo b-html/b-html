@@ -1,7 +1,1 @@
-.envrc
-.tmp
-*.log
-coverage
-dist
-lib
-node_modules
+/target
