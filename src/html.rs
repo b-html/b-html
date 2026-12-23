@@ -1,6 +1,7 @@
 //! Formatting the node tree as HTML (the `html` formatter of v0.9.0).
 
-use crate::node::{Attribute, Node};
+use crate::node::Attribute;
+use crate::node::Node;
 
 pub(crate) fn format(nodes: &[Node]) -> String {
     let mut html = String::new();

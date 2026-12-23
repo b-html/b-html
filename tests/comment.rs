@@ -1,6 +1,7 @@
 mod common;
 
-use common::{assert_error, assert_html};
+use common::assert_error;
+use common::assert_html;
 
 #[test]
 fn test_comment() {

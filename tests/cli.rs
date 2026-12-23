@@ -1,5 +1,6 @@
 use std::path::Path;
-use std::process::{Command, Output};
+use std::process::Command;
+use std::process::Output;
 
 fn b_html(current_dir: &Path, args: &[&str]) -> Output {
     Command::new(env!("CARGO_BIN_EXE_b-html"))
