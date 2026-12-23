@@ -1,8 +1,12 @@
 //! Building the node tree from lines using the off-side rule.
 
-use crate::error::{Error, ErrorKind};
-use crate::line::{self, Line};
-use crate::node::{Attribute, Node, NodeType};
+use crate::error::Error;
+use crate::error::ErrorKind;
+use crate::line;
+use crate::line::Line;
+use crate::node::Attribute;
+use crate::node::Node;
+use crate::node::NodeType;
 
 /// Parses a b-html source into the top-level nodes.
 pub(crate) fn parse(source: &str) -> Result<Vec<Node>, Error> {

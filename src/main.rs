@@ -1,5 +1,6 @@
 use std::ffi::OsStr;
-use std::path::{Path, PathBuf};
+use std::path::Path;
+use std::path::PathBuf;
 use std::process::ExitCode;
 
 /// A CLI for b-html (b-html to HTML converter)

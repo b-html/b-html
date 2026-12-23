@@ -1,6 +1,7 @@
 mod common;
 
-use common::{assert_error, assert_html};
+use common::assert_error;
+use common::assert_html;
 
 // NOTE: The expected values in the original tests are written as multi-line strings,
 // but b-html v0.9.0 actually joins the parts with a space. The actual output is used here.
