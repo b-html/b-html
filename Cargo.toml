@@ -11,6 +11,7 @@ publish = false
 clap = { version = "4.6.10", features = ["derive"] }
 
 [dev-dependencies]
+anyhow = "1.0.105"
 tempfile = "3.27.0"
 
 [lints.clippy]

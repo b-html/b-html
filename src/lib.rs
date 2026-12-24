@@ -1,7 +1,9 @@
 //! b-html: An easy HTML syntax sugar.
 //!
 //! ```
-//! assert_eq!(b_html::convert("<p\n  @class foo\n  Hello").unwrap(), r#"<p class="foo">Hello</p>"#);
+//! let html = b_html::convert("<p\n  @class foo\n  Hello")?;
+//! assert_eq!(html, r#"<p class="foo">Hello</p>"#);
+//! # Ok::<(), anyhow::Error>(())
 //! ```
 
 mod error;

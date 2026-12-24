@@ -8,13 +8,15 @@ pub fn assert_html(source: &str, expected: &str) {
 
 #[track_caller]
 pub fn assert_error(source: &str, line_number: usize, column_number: usize, message: &str) {
-    let error = b_html::convert(source).unwrap_err();
-    assert_eq!(
-        (
-            error.line_number(),
-            error.column_number(),
-            error.to_string().as_str()
+    match b_html::convert(source) {
+        Err(error) => assert_eq!(
+            (
+                error.line_number(),
+                error.column_number(),
+                error.to_string().as_str()
+            ),
+            (line_number, column_number, message)
         ),
-        (line_number, column_number, message)
-    );
+        Ok(html) => panic!("expected an error, but converted to {html:?}"),
+    }
 }
