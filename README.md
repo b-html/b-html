@@ -82,9 +82,32 @@ Text is not escaped. You can write raw HTML with `>` (e.g. `><br />`).
 
 ## CLI
 
+### Installation
+
+Download a binary from [GitHub Releases](https://github.com/b-html/b-html/releases).
+
+```console
+$ # e.g. x86_64 Linux
+$ curl -fsSL https://github.com/b-html/b-html/releases/latest/download/b-html-x86_64-unknown-linux-gnu.tar.gz | tar xz
+$ ./b-html --version
+```
+
+Available targets:
+
+- `x86_64-unknown-linux-gnu`
+- `aarch64-unknown-linux-gnu`
+- `x86_64-apple-darwin`
+- `aarch64-apple-darwin`
+
+Or build it from source:
+
 ```console
 $ cargo install --git https://github.com/b-html/b-html
+```
 
+### Usage
+
+```console
 $ # index.bhtml -> index.html
 $ b-html index.bhtml
 
